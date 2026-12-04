@@ -1,10 +1,8 @@
 ---
 visibility: dm-only
-publish: false
 title: Dinner at the Hin Hideaway
 type: vignette
 status: pending
-draft: true
 canon: potential
 tags:
   - dm-only

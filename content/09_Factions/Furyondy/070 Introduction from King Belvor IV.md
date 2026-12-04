@@ -1,5 +1,4 @@
 ---
-publish: false
 title: '070 Introduction from King Belvor IV'
 aliases: []
 type: dm-notes

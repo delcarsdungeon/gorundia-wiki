@@ -1,5 +1,4 @@
 ---
-publish: false
 title: '065 Arrival of the Delegation'
 aliases: []
 type: dm-notes

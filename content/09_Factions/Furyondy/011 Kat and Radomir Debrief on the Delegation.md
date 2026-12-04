@@ -1,6 +1,5 @@
 ---
 visibility: dm-only
-publish: false
 title: Kat and Radomir Debrief
 type: scene
 category: campaign

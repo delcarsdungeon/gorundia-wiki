@@ -1,5 +1,4 @@
 ---
-publish: false
 title: '095 To Thranduil from Furyondy'
 aliases: []
 type: dm-notes

@@ -1,6 +1,5 @@
 ---
 visibility: dm-only
-publish: false
 title: Kat and Radomir assess the Delegation
 type: scene
 category: campaign

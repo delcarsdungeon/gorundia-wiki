@@ -1,6 +1,5 @@
 ---
 visibility: dm-only
-publish: false
 title: Neltara’s Private Meeting with Thranduil
 aliases:
   - The Knife Talk

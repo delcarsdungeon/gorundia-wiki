@@ -1,6 +1,5 @@
 ---
 visibility: dm-only
-publish: false
 title: Furyondy Delegation Deep Dive
 aliases:
   - "Furyondian Embassy"

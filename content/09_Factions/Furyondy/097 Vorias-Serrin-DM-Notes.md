@@ -1,6 +1,5 @@
 ---
 visibility: dm-only
-publish: false
 title: "Vorias Serrin: A Call from Chendl"
 type: dm-notes
 status: pending

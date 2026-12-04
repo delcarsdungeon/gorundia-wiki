@@ -1,6 +1,5 @@
 ---
 visibility: dm-only
-publish: false
 title: Delegation to see the Lord Marshal
 type: scene
 category: campaign

@@ -1,6 +1,5 @@
 ---
 visibility: dm-only
-publish: false
 title: Gift from Furyondy
 type: event
 category: campaign

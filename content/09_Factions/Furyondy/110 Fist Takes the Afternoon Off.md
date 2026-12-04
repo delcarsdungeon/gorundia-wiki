@@ -4,7 +4,6 @@ type: vignette
 status: pending
 canon: potential
 visibility: dm-only
-publish: false
 related:
   - "[[Neltara Blackheart]]"
   - "[[100 Neltaras-Dinner-at-the-Hin-Hideaway]]"

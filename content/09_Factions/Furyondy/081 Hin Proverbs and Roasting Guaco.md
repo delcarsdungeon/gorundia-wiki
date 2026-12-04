@@ -1,5 +1,4 @@
 ---
-publish: false
 title: '081 Hin Proverbs and Roasting Guaco'
 aliases: []
 type: dm-notes
