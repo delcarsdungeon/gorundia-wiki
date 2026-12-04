@@ -7,7 +7,7 @@ visibility: dm-only
 publish: false
 related:
   - "[[Neltara Blackheart]]"
-  - "[[Neltaras-Dinner-at-the-Hin-Hideaway]]"
+  - "[[100 Neltaras-Dinner-at-the-Hin-Hideaway]]"
   - "[[Blood and Sand Crew]]"
 ---
 

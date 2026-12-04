@@ -16,7 +16,7 @@ tags:
 
 > **DM and assistant continuity note. Potential scene, pending, draft.** This visit has not happened in campaign canon. The childhood anecdotes about Rashgar and Rykeena are draft additions. Reigar, Rashida, Rashgar, and Delcar are prospective dinner guests. Neltara offers to pass the invitations along. Treat any visit as pending until Delcar confirms it.
 
-Same afternoon: [[Fist Takes the Afternoon Off]].
+Same afternoon: [[110 Fist Takes the Afternoon Off]].
 
 ![[Neltara at dinner.png]]
 ## Before dinner
