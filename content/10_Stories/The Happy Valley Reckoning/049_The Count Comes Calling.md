@@ -1,5 +1,5 @@
 ---
-title: The Count Comes Calling
+title: "049 - The Count Comes Calling"
 aliases: []
 type: vignette
 category: story
@@ -985,3 +985,7 @@ Jessa very deliberately rearranged the teaspoons.
 “No, milady.”
 
 “Good.”
+
+---
+
+[[001 The Happy Valley Reckoning|Story index]] · [[049a_A Silver Piece|Next: 049a - A Silver Piece]]

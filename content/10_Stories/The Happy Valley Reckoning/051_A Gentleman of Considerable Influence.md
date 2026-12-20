@@ -1,5 +1,5 @@
 ---
-title: A Gentleman of Considerable Influence
+title: "051 - A Gentleman of Considerable Influence"
 aliases: []
 type: vignette
 category: story
@@ -935,3 +935,7 @@ The knight-captain joined him.
 The wizard looked at him.
 
 “Captain, until approximately twenty minutes ago, I would have been prepared to publish a very lengthy and extremely well-supported paper explaining why *he* couldn't do that.”
+
+---
+
+[[001 The Happy Valley Reckoning|Story index]] · [[051a_A Matter of Urgency|Next: 051a - A Matter of Urgency]]

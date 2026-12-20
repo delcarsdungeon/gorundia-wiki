@@ -1,5 +1,5 @@
 ---
-title: His Lordship and His Effects
+title: "048 - His Lordship and His Effects"
 aliases: []
 type: vignette
 category: story
@@ -613,3 +613,7 @@ Jessa returned several minutes later.
 Aylassa looked delighted.
 
 “Jessa! You make it sound as though he were entirely wrong.”
+
+---
+
+[[001 The Happy Valley Reckoning|Story index]] · [[049_The Count Comes Calling|Next: 049 - The Count Comes Calling]]

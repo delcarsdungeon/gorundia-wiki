@@ -1,5 +1,5 @@
 ---
-title: An Invitation to Breakfast
+title: "035 - An Invitation to Breakfast"
 aliases: []
 type: vignette
 category: story
@@ -198,3 +198,7 @@ The old hin considered how best to put it.
 He looked at Jessa.
 
 “You’ll want to go in with her.”
+
+---
+
+[[001 The Happy Valley Reckoning|Story index]] · [[036_The Lord Marshal Consultation - Full Room Scene|Next: 036 - The Lord Marshal Consultation]]

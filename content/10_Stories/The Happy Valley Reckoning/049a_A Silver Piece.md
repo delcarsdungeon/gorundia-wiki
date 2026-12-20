@@ -1,5 +1,5 @@
 ---
-title: A Silver Piece
+title: "049a - A Silver Piece"
 aliases: []
 type: vignette
 category: story
@@ -857,3 +857,7 @@ Vorias began to laugh.
 Jessa closed her eyes.
 
 “Of course you would.”
+
+---
+
+[[001 The Happy Valley Reckoning|Story index]] · [[049b_Professional Courtesy|Next: 049b - Professional Courtesy]]

@@ -1,5 +1,5 @@
 ---
-title: 'The Bridge Toll'
+title: "030 - The Bridge Toll"
 aliases: []
 type: vignette
 category: story
@@ -392,3 +392,7 @@ Jessa looked straight ahead.
 Aylassa smiled.
 
 “Excellent. You really are learning.”
+
+---
+
+[[001 The Happy Valley Reckoning|Story index]] · [[035_An Invitation to Breakfast|Next: 035 - An Invitation to Breakfast]]

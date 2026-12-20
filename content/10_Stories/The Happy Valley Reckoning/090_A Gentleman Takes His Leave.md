@@ -1,5 +1,5 @@
 ---
-title: A Gentleman Takes His Leave
+title: "090 - A Gentleman Takes His Leave"
 aliases: []
 type: vignette
 category: story
@@ -249,3 +249,7 @@ The first letter arrived the following morning.
 > Four times.
 >
 > I have just finished going over the corrected schedule.
+
+---
+
+[[001 The Happy Valley Reckoning|Story index]] · [[100_At Your Earliest Convenience|Next: 100 - At Your Earliest Convenience]]

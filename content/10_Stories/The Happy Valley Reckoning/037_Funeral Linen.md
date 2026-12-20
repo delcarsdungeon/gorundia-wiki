@@ -1,5 +1,5 @@
 ---
-title: Funeral Linen
+title: "037 - Funeral Linen"
 aliases: []
 type: vignette
 category: story
@@ -147,3 +147,7 @@ She frowned.
 ---
 
 Illustration · [image(1).webp](https://chatgpt.com/library?file_id=libfile_1a91e438a5f48191b844ee96ddd22ca2&account_id=personal)
+
+---
+
+[[001 The Happy Valley Reckoning|Story index]] · [[038_The West Passage|Next: 038 - The West Passage]]

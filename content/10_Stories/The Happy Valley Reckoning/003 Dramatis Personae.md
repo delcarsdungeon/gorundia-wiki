@@ -1,5 +1,5 @@
 ---
-title: Dramatis Personae
+title: "003 - Dramatis Personae"
 aliases: []
 type: reference
 category: story
@@ -235,3 +235,6 @@ Aylassa has called in a few favors. The new hands come from the Assassins' Guild
 > 
 > > “Begging your pardon, my lady, but they’ve been protecting their own for some time now. Might be they’d appreciate seeing the job finished.”
 
+---
+
+[[001 The Happy Valley Reckoning|Story index]] · [[010_House of the Bound Word - Aylassa Arrives|Begin: 010 - The House of the Bound Word]]

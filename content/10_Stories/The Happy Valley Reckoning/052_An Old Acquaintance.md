@@ -1,5 +1,5 @@
 ---
-title: An Old Acquaintance
+title: "052 - An Old Acquaintance"
 aliases: []
 type: vignette
 category: story
@@ -345,3 +345,7 @@ From downstairs came the sound of Mr. Wink very politely requesting that someone
 Aylassa picked up the book.
 
 “I'd like to know what I bought with it.”
+
+---
+
+[[001 The Happy Valley Reckoning|Story index]] · [[053_Five Knights|Next: 053 - Five Knights]]

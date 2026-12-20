@@ -1,3 +1,7 @@
+---
+title: "036 - The Lord Marshal Consultation"
+---
+
 # The Lord Marshal Consultation — Full Room Scene
 
 > [!info] DM scene / full viewpoint
@@ -277,4 +281,6 @@ Mirabel picks up her embroidery.
 
 **DM note:** Oswyck understands only pieces of the Elvish. He hears “Lord Marshal” first, then references to flaying, insults, challenges, duels, and murder. He is not being made stupid: he recognizes a trap and tries to extricate himself without issuing a challenge. Aylassa, meanwhile, is sincerely entertained and already knows she has ample latitude to punish the threatening manservant. Her question is about the outer legal limit, not basic permission.
 
-Related: [[036b_Aylassa to Beringer - The Lord Marshal Consultation]]
+---
+
+[[001 The Happy Valley Reckoning|Story index]] · [[036b_Aylassa to Beringer - The Lord Marshal Consultation|Next: 036b - What Beringer Hears]]

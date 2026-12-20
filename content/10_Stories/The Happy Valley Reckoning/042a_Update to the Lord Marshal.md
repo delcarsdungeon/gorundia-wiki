@@ -1,5 +1,5 @@
 ---
-title: Update to the Lord Marshal
+title: "042a - Update to the Lord Marshal"
 aliases: []
 type: vignette
 category: story
@@ -271,3 +271,7 @@ Arlen reached the tent flap.
 “And I would like both women to continue communicating from somewhere else.”
 
 Then he was gone.
+
+---
+
+[[001 The Happy Valley Reckoning|Story index]] · [[042b_Anyway, How Are You|Next: 042b - Anyway, How Are You?]]

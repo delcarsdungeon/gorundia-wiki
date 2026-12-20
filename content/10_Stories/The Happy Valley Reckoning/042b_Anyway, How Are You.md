@@ -1,5 +1,5 @@
 ---
-title: Anyway, How Are You?
+title: "042b - Anyway, How Are You?"
 type: vignette
 category: story
 status: draft
@@ -29,3 +29,7 @@ related:
 
 > [!note]- Aylassa’s sketch for Orin
 > ![[90_Assets/portraits/Happy Valley/Harl Vey - Aylassa Sketch.png]]
+
+---
+
+[[001 The Happy Valley Reckoning|Story index]] · [[043_A Perfectly Innocent Woman|Next: 043 - A Perfectly Innocent Woman]]

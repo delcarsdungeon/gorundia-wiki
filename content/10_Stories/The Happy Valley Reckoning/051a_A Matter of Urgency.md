@@ -1,5 +1,5 @@
 ---
-title: A Matter of Urgency
+title: "051a - A Matter of Urgency"
 aliases: []
 type: vignette
 category: story
@@ -289,3 +289,7 @@ Then she turned to Aylassa.
 “Shall we go and see Miss Voss?”
 
 “Yes, darling. Let's.”
+
+---
+
+[[001 The Happy Valley Reckoning|Story index]] · [[052_An Old Acquaintance|Next: 052 - An Old Acquaintance]]

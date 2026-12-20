@@ -1,5 +1,5 @@
 ---
-title: A Matter of Record
+title: "045 - A Matter of Record"
 aliases: []
 type: vignette
 category: story
@@ -595,3 +595,7 @@ Aylassa followed her gaze.
 “So that I might lay out something dark.”
 
 Aylassa’s laughter followed them down the corridor.
+
+---
+
+[[001 The Happy Valley Reckoning|Story index]] · [[046_A Question of Hospitality|Next: 046 - A Question of Hospitality]]

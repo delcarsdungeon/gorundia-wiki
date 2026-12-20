@@ -1,5 +1,5 @@
 ---
-title: At Your Earliest Convenience
+title: "100 - At Your Earliest Convenience"
 aliases:
   - Happy Valley Fallout
 type: vignette
@@ -927,3 +927,7 @@ Aylassa's smile began at the corners of her mouth.
 Aylassa reached beneath the table, found her hand and gave it a squeeze.
 
 For once in her very long life she kept her mouth shut.
+
+---
+
+[[001 The Happy Valley Reckoning|Story index]] · [[101_Happy Valley Postscript|Next: 101 - A Matter of Considerable Professional Interest]]

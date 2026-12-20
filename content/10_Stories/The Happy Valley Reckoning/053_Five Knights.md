@@ -1,5 +1,5 @@
 ---
-title: Five Knights
+title: "053 - Five Knights"
 aliases: []
 type: vignette
 category: story
@@ -405,3 +405,7 @@ They went a little farther.
 He did.
 
 And when she held out her hand afterward he took that, too.
+
+---
+
+[[001 The Happy Valley Reckoning|Story index]] · [[054_Outstanding Obligations|Next: 054 - Outstanding Obligations]]

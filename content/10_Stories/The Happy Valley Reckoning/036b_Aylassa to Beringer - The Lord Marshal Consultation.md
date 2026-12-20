@@ -1,3 +1,7 @@
+---
+title: "036b - What Beringer Hears"
+---
+
 # Message to Beringer — Aylassa’s Consultation
 
 > [!info] Player-facing / Beringer-only audio
@@ -86,3 +90,7 @@
 *[The message ends.]*
 
 ![[90_Assets/portraits/Happy Valley/Aylassa - Message to Beringer.webp]]
+
+---
+
+[[001 The Happy Valley Reckoning|Story index]] · [[037_Funeral Linen|Next: 037 - Funeral Linen]]

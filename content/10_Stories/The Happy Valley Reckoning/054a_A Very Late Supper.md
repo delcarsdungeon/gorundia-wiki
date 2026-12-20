@@ -1,5 +1,5 @@
 ---
-title: A Very Late Supper
+title: "054a - A Very Late Supper"
 aliases: []
 type: vignette
 category: story
@@ -307,3 +307,7 @@ Then Clem leaned across the carrots.
 ---
 
 The first horns sounded from the road while they were still arguing about it.
+
+---
+
+[[001 The Happy Valley Reckoning|Story index]] · [[055_The Law Arrives|Next: 055 - The Law Arrives]]

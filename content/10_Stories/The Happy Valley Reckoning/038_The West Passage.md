@@ -1,5 +1,5 @@
 ---
-title: The West Passage
+title: "038 - The West Passage"
 aliases: []
 type: vignette
 category: story
@@ -248,3 +248,7 @@ For a little while they sat listening to the rain on the veranda roof.
 Aylassa found a card, borrowed Jessa’s pen and began to write.
 
 “Do you know,” she said, “when I promised them a special breakfast I’d got as far as having the cook do something clever with the eggs.”
+
+---
+
+[[001 The Happy Valley Reckoning|Story index]] · [[040_Breakfast at Larkmeadow|Next: 040 - Breakfast at Larkmeadow]]

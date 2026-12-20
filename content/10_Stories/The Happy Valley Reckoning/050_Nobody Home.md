@@ -1,5 +1,5 @@
 ---
-title: Nobody Home
+title: "050 - Nobody Home"
 aliases: []
 type: vignette
 category: story
@@ -739,3 +739,7 @@ The elf, the seer and the quiet young woman with the ruined sleeve.
 For the first time since Count Serrin's arrival, she found herself seriously reconsidering one of her professional decisions.
 
 She should have used the last dose on herself.
+
+---
+
+[[001 The Happy Valley Reckoning|Story index]] · [[051_A Gentleman of Considerable Influence|Next: 051 - A Gentleman of Considerable Influence]]

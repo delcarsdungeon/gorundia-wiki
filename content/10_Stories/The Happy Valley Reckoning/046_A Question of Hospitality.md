@@ -1,5 +1,5 @@
 ---
-title: A Question of Hospitality
+title: "046 - A Question of Hospitality"
 aliases: []
 type: vignette
 category: story
@@ -1487,3 +1487,7 @@ Then he looked at Jessa.
 “May I suggest we send for another cask of the good ale?”
 
 “I think that would be very wise.”
+
+---
+
+[[001 The Happy Valley Reckoning|Story index]] · [[047_A Pleasant Distraction|Next: 047 - A Pleasant Distraction]]

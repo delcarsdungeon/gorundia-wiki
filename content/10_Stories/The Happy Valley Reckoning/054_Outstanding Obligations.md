@@ -1,5 +1,5 @@
 ---
-title: Outstanding Obligations
+title: "054 - Outstanding Obligations"
 aliases: []
 type: vignette
 category: story
@@ -299,3 +299,7 @@ Aylassa looked toward the stairs.
 For the first time in several hours Jessa saw something familiar come back into her mistress's face.
 
 “Come along, darling. We're going to have a dinner party.”
+
+---
+
+[[001 The Happy Valley Reckoning|Story index]] · [[054a_A Very Late Supper|Next: 054a - A Very Late Supper]]

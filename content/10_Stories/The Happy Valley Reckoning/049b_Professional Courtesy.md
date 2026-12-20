@@ -1,5 +1,5 @@
 ---
-title: Professional Courtesy
+title: "049b - Professional Courtesy"
 aliases: []
 type: vignette
 category: story
@@ -425,3 +425,7 @@ He looked down at her.
 There was absolutely nothing absent-minded about his expression.
 
 “Oh, I imagine so.”
+
+---
+
+[[001 The Happy Valley Reckoning|Story index]] · [[050_Nobody Home|Next: 050 - Nobody Home]]

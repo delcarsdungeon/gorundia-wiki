@@ -1,5 +1,5 @@
 ---
-title: A Matter of Considerable Professional Interest
+title: "101 - A Matter of Considerable Professional Interest"
 aliases:
   - Happy Valley Postscript
 type: vignette
@@ -979,3 +979,7 @@ Aylassa noticed her smiling.
 Jessa turned the page slightly away from her.
 
 “Exceedingly.”
+
+---
+
+[[001 The Happy Valley Reckoning|Story index]] · [[110_A Matter of Tea|Next: 110 - A Matter of Tea]]

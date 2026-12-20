@@ -1,5 +1,5 @@
 ---
-title: The New Help
+title: "042 - The New Help"
 aliases: []
 type: vignette
 category: story
@@ -251,3 +251,7 @@ Shortly before the first course, Wink sought out his employer.
 “Oh? I rather liked him there.”
 
 “Yes, my lady. Unfortunately, so did the flies.”
+
+---
+
+[[001 The Happy Valley Reckoning|Story index]] · [[042a_Update to the Lord Marshal|Next: 042a - Update to the Lord Marshal]]

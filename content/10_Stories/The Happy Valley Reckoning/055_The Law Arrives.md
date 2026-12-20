@@ -1,5 +1,5 @@
 ---
-title: The Law Arrives
+title: "055 - The Law Arrives"
 aliases: []
 type: vignette
 category: story
@@ -525,3 +525,7 @@ Jessa considered.
 Alayn looked up sharply.
 
 His father was already halfway to the door.
+
+---
+
+[[001 The Happy Valley Reckoning|Story index]] · [[090_A Gentleman Takes His Leave|Next: 090 - A Gentleman Takes His Leave]]

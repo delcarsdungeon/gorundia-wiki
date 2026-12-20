@@ -1,5 +1,5 @@
 ---
-title: The House of the Bound Word
+title: "010 - The House of the Bound Word"
 aliases:
   - House of the Bound Word
   - Taur-Endorath
@@ -702,3 +702,7 @@ Dwalric turned his head slightly.
 The footman by the door straightened.
 
 “Ask Jessa Ardell whether she will attend us.”
+
+---
+
+[[001 The Happy Valley Reckoning|Story index]] · [[020_The Interview and The Three Crows|Next: 020 - The Interview and The Three Crows]]

@@ -1,5 +1,5 @@
 ---
-title: A Midnight Disturbance
+title: "041 - A Midnight Disturbance"
 aliases: []
 type: vignette
 category: story
@@ -181,3 +181,7 @@ A little later he heard her ladyship speaking again, very softly.
 He couldn’t make out the words.
 
 When he heard her say them a second time, he realized she was talking to the horse.
+
+---
+
+[[001 The Happy Valley Reckoning|Story index]] · [[042_The New Help|Next: 042 - The New Help]]

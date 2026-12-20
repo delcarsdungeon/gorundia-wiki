@@ -1,5 +1,5 @@
 ---
-title: 'Breakfast at Larkmeadow'
+title: "040 - Breakfast at Larkmeadow"
 aliases: []
 type: vignette
 category: story
@@ -537,3 +537,7 @@ That little laugh finally surfaced.
 Cadric Vayneholt believed her.
 
 That was the worst part.
+
+---
+
+[[001 The Happy Valley Reckoning|Story index]] · [[041_A Midnight Disturbance|Next: 041 - A Midnight Disturbance]]

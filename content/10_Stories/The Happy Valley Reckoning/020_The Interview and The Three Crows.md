@@ -1,5 +1,5 @@
 ---
-title: 'The Interview and The Three Crows'
+title: "020 - The Interview and The Three Crows"
 aliases: []
 type: vignette
 category: story
@@ -715,3 +715,7 @@ They rode on.
 Behind them, The Three Crows grew smaller in the morning mist.
 
 Ahead, Happy Valley waited with its clean names, quiet houses, and all the little lies people tell when they have learned no one is coming.
+
+---
+
+[[001 The Happy Valley Reckoning|Story index]] · [[030_The Bridge Toll|Next: 030 - The Bridge Toll]]

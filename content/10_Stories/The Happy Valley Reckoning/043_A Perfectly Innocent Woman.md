@@ -1,5 +1,5 @@
 ---
-title: A Perfectly Innocent Woman
+title: "043 - A Perfectly Innocent Woman"
 aliases: []
 type: vignette
 category: story
@@ -339,3 +339,7 @@ Then she turned toward the door.
 She was nearly through the door when she stopped.
 
 “And would somebody please bring Lady Caldray some honey?”
+
+---
+
+[[001 The Happy Valley Reckoning|Story index]] · [[044_A Professional Courtesy|Next: 044 - A Professional Courtesy]]

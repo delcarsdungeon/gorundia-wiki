@@ -1,5 +1,5 @@
 ---
-title: Happy Valley - Final Disposition
+title: "200 - Happy Valley - Final Disposition"
 aliases: [Final Disposition of the Larkmeadow Household]
 type: reference
 tags: [happy-valley-reckoning, spoilers]
@@ -85,3 +85,7 @@ No final sentences are recorded for the prisoners.
 **Vorias Serrin** put Rimmand's letter with Evelyne's. He and Jessa began corresponding. **Norwin Stoneyeye** helped reduce the Count's next letter from seven pages to three. Vorias also made Jessa a Whisper Leaf. They can now exchange properly dated and indexed letters without the slightest delay.
 
 [[100_At Your Earliest Convenience|The King's letters]] · [[101_Happy Valley Postscript|Happy Valley Postscript]] · [[110_A Matter of Tea|On to Bard's Gate]]
+
+---
+
+[[001 The Happy Valley Reckoning|Story index]]

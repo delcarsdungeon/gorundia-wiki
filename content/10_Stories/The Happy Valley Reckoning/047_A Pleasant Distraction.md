@@ -1,5 +1,5 @@
 ---
-title: A Pleasant Distraction
+title: "047 - A Pleasant Distraction"
 aliases: []
 type: vignette
 category: story
@@ -663,3 +663,7 @@ Then he lowered his cup.
 “What?”
 
 “I think she actually likes him.”
+
+---
+
+[[001 The Happy Valley Reckoning|Story index]] · [[048_His Lordship and His Effects|Next: 048 - His Lordship and His Effects]]

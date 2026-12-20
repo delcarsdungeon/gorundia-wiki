@@ -1,5 +1,5 @@
 ---
-title: 'The Happy Valley Reckoning'
+title: "001 - The Happy Valley Reckoning"
 aliases: []
 type: vignette
 category: story
@@ -88,4 +88,6 @@ After Sweetbarrow, before the royal audience. Aylassa has allowed time for Ellis
 - **200** · **Spoilers through 101** · [[200 Happy Valley - Final Disposition|Final Disposition]] — Who went home, who stayed on and who is still waiting for the Crown.
 - [[The House of the Bound Word DM Notes|Taur-Endorath timing and DM notes]]
 
+---
 
+[[003 Dramatis Personae|Meet the cast: 003 - Dramatis Personae]]

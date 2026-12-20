@@ -1,5 +1,5 @@
 ---
-title: A Professional Courtesy
+title: "044 - A Professional Courtesy"
 aliases: []
 type: vignette
 category: story
@@ -1125,3 +1125,7 @@ She rose, stretched, and retrieved her knife from the little table.
 Aylassa slipped the knife into her belt.
 
 “I should hate to interrupt anything important.”
+
+---
+
+[[001 The Happy Valley Reckoning|Story index]] · [[045_A Matter of Record|Next: 045 - A Matter of Record]]
