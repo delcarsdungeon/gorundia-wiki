@@ -1,0 +1,29 @@
+{
+	"nodes":[
+		{"id":"bddd8fb8e72326c8","type":"text","text":"[[Olsten Ryomar]], King Olsten I\nB: 1152\nM: 1168\nCrowned: 1168\nD: 1202","x":-690,"y":-1620,"width":310,"height":160,"color":"#0008ff"},
+		{"id":"84cdafb4d3059a07","type":"text","text":"[[Allynora Vogel]]\nB: 1146\nM: 1168\nD: 1210","x":-280,"y":-1620,"width":250,"height":160,"color":"#002aff"},
+		{"id":"d3dc3c26c6bdf434","type":"text","text":"All dates are in the Oeridian Reckoning","x":-470,"y":-1820,"width":250,"height":80},
+		{"id":"8b91e4bcd1c019f1","type":"text","text":"[[Kylesstra Ryomar|Kylestra Orenic]]\nB: 1185\nM: 1208\n","x":-200,"y":-1240,"width":250,"height":121},
+		{"id":"be5ab8332fbfdae2","type":"text","text":"[[Lydena Ryomar]]","x":95,"y":-1240,"width":250,"height":60},
+		{"id":"0a0630cda4a75ee8","type":"text","text":"[[Priam Ryomar]], King Rimmand II\nB:  1180 OR\nM: 1200 OR\nCrowned: 1202 OR\n","x":-1200,"y":-1240,"width":330,"height":180},
+		{"id":"3a1a27a1703dcb3f","type":"text","text":"[[Nelessa Gellbeck]]\nB: 1182\nM: 1200\nD: 1215 OR","x":-815,"y":-1240,"width":250,"height":140},
+		{"id":"d0c6d627d6ef0bc2","type":"text","text":"[[Glandyr Ryomar]]\nB: 1188 OR\nM: 1208 OR","x":-505,"y":-1240,"width":250,"height":121},
+		{"id":"ea16a9a140d60252","type":"text","text":"[[Porthos Ryomar]]\nB: 1208 OR","x":-995,"y":-1000,"width":250,"height":60},
+		{"id":"199520640a5ba7cc","type":"text","text":"[[Elspeth Ryomar]]\nB: 1208","x":-345,"y":-1000,"width":250,"height":60}
+	],
+	"edges":[
+		{"id":"3a821d54939b8739","fromNode":"0a0630cda4a75ee8","fromSide":"bottom","toNode":"ea16a9a140d60252","toSide":"top"},
+		{"id":"c5f4e819f58d51b9","fromNode":"0a0630cda4a75ee8","fromSide":"right","toNode":"3a1a27a1703dcb3f","toSide":"left","toEnd":"none"},
+		{"id":"115fe2c71a8516ab","fromNode":"3a1a27a1703dcb3f","fromSide":"bottom","toNode":"ea16a9a140d60252","toSide":"top"},
+		{"id":"556ef5f67b725042","fromNode":"d0c6d627d6ef0bc2","fromSide":"right","toNode":"8b91e4bcd1c019f1","toSide":"left","toEnd":"none"},
+		{"id":"a39074037228184a","fromNode":"d0c6d627d6ef0bc2","fromSide":"bottom","toNode":"199520640a5ba7cc","toSide":"top"},
+		{"id":"da286184aa921d10","fromNode":"8b91e4bcd1c019f1","fromSide":"bottom","toNode":"199520640a5ba7cc","toSide":"top"},
+		{"id":"45e3fe20acad96e9","fromNode":"bddd8fb8e72326c8","fromSide":"right","toNode":"84cdafb4d3059a07","toSide":"left","toEnd":"none"},
+		{"id":"e9aff366d0ef946e","fromNode":"bddd8fb8e72326c8","fromSide":"bottom","toNode":"d0c6d627d6ef0bc2","toSide":"top"},
+		{"id":"6028594bb431eca6","fromNode":"bddd8fb8e72326c8","fromSide":"bottom","toNode":"0a0630cda4a75ee8","toSide":"top"},
+		{"id":"157726060cc244ac","fromNode":"84cdafb4d3059a07","fromSide":"bottom","toNode":"d0c6d627d6ef0bc2","toSide":"top"},
+		{"id":"d84178c087811737","fromNode":"84cdafb4d3059a07","fromSide":"bottom","toNode":"0a0630cda4a75ee8","toSide":"top"},
+		{"id":"813da8be2dbd38ba","fromNode":"84cdafb4d3059a07","fromSide":"bottom","toNode":"be5ab8332fbfdae2","toSide":"top"},
+		{"id":"3f3fad2cce2ff3e2","fromNode":"bddd8fb8e72326c8","fromSide":"bottom","toNode":"be5ab8332fbfdae2","toSide":"top"}
+	]
+}
